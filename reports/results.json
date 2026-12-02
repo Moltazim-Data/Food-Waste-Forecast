@@ -1,0 +1,72 @@
+{
+  "zeitraum_test": "2026-07-01 – 2026-10-31",
+  "zeilen_test": 2264,
+  "standorte": 30,
+  "annahmen": {
+    "portion_kg": 0.4,
+    "kosten_pro_portion_eur": 2.8,
+    "puffer_baseline": 1.1,
+    "ml_sicherheitsfaktor": 1.09,
+    "fehltage_ziel_validierung_pct": 22.4
+  },
+  "baseline": {
+    "bestellt": 649365,
+    "ist": 587973,
+    "abfall_portionen": 74740,
+    "fehl_portionen": 13348,
+    "abfall_kg": 29896,
+    "abfall_kosten_eur": 209272,
+    "mae": 38.9,
+    "abfall_quote_pct": 11.5,
+    "tage_mit_fehlmenge_pct": 22.7
+  },
+  "ml": {
+    "bestellt": 616855,
+    "ist": 587973,
+    "abfall_portionen": 40760,
+    "fehl_portionen": 11878,
+    "abfall_kg": 16304,
+    "abfall_kosten_eur": 114128,
+    "mae": 23.2,
+    "abfall_quote_pct": 6.6,
+    "tage_mit_fehlmenge_pct": 24.9
+  },
+  "abfall_reduktion_pct": 45.5,
+  "abfall_gespart_kg": 13592,
+  "kosten_gespart_eur": 95144,
+  "kosten_gespart_eur_pro_jahr_hochgerechnet": 282338,
+  "nach_typ": [
+    {
+      "typ": "Betriebsrestaurant",
+      "abfall_baseline": 44161,
+      "abfall_ml": 21198,
+      "reduktion_pct": 52.0,
+      "fehltage_baseline_pct": 24.1,
+      "fehltage_ml_pct": 35.2
+    },
+    {
+      "typ": "Kindergarten",
+      "abfall_baseline": 8563,
+      "abfall_ml": 4134,
+      "reduktion_pct": 51.7,
+      "fehltage_baseline_pct": 21.4,
+      "fehltage_ml_pct": 25.1
+    },
+    {
+      "typ": "Pflegeheim",
+      "abfall_baseline": 8358,
+      "abfall_ml": 5348,
+      "reduktion_pct": 36.0,
+      "fehltage_baseline_pct": 21.7,
+      "fehltage_ml_pct": 18.1
+    },
+    {
+      "typ": "Schule",
+      "abfall_baseline": 13658,
+      "abfall_ml": 10080,
+      "reduktion_pct": 26.2,
+      "fehltage_baseline_pct": 23.7,
+      "fehltage_ml_pct": 14.2
+    }
+  ]
+}
