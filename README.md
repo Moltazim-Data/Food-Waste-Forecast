@@ -1,5 +1,7 @@
 # Food Waste Forecast – Contract Catering
 
+[![tests](https://github.com/Moltazim-Data/food-waste-forecast/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/food-waste-forecast/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 > Practice project: forecasting meal portions per site (kindergarten, school, staff restaurant, care home) instead of "last week + 10 % buffer" – with a fair comparison at the same service level and Power BI-ready output.
 
 ⚠️ **Synthetic sample data** – no real company data. kg and € values are based on assumptions. The detailed report and Power BI guide are written in **German**.
@@ -50,6 +52,9 @@ tests/          test_pipeline.py
 - For real use: pilot, feedback from the kitchens, a human makes the final call.
 
 **Tech:** Python · pandas · scikit-learn · matplotlib · pytest · Power BI (DAX)
+
+## License
+MIT – see [LICENSE](LICENSE). Sample data only.
 
 ---
 
